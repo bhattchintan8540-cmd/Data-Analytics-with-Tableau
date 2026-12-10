@@ -101,13 +101,7 @@ The packaged workbook contains an interactive dashboard focused on **comparative
 
 **To freely move between the Sales Dashboard and the Customer Dashboard:**
 
-> Hold **`Alt`** + Click on the navigation icon shown below:
-
-<p align="center">
-  <img src="./Readme/navigation-icon.png" alt="Navigation Icon - Alt + Click" width="90"/>
-</p>
-
-This allows smooth switching between different dashboard views without disrupting filters or current selections.
+> Hold **`Alt`** + **RIGHT CLICK** on Mouse and click on the blue drop-down button named as "Sales Dashboard / Customer Dashboard" on the top right corner of the dashboard screens. This allows you to switch between the two dashboards — "Sales Dashboard" and "Customer Dashboard" — freely.
 
 ---
 
